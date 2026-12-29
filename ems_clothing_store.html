@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMS — Everyday Motion Supply</title>
+<style>
+:root{--ink:#101010;--paper:#f5f5f2;--muted:#777;--line:#deded9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.announcement{background:#111;color:#fff;text-align:center;padding:10px 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid var(--line);background:rgba(245,245,242,.95);position:sticky;top:0;z-index:5}
+.logo{font-size:29px;font-weight:900;letter-spacing:-2px}.logo span{font-weight:400}.nav{display:flex;gap:28px;font-size:12px;text-transform:uppercase;letter-spacing:1.3px}.bag{font-size:12px;border:1px solid #111;padding:10px 14px}
+.hero{min-height:590px;background:#151515;color:white;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:70px 8%;gap:30px;overflow:hidden}
+.kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#aaa}.hero h1{font-size:clamp(58px,9vw,120px);line-height:.84;letter-spacing:-7px;margin:25px 0}.hero p{color:#bbb;max-width:390px;line-height:1.7;font-size:14px}.cta{display:inline-block;margin-top:22px;background:white;color:#111;padding:16px 24px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold}
+.hero-art{height:420px;display:flex;align-items:center;justify-content:center;position:relative}.orb{width:min(360px,75vw);aspect-ratio:1;border:1px solid #555;border-radius:50%;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg)}.orb:before{content:"EMS";font-size:clamp(80px,14vw,150px);font-weight:900;letter-spacing:-12px;color:#f4f4f0}.orb:after{content:"EST. 2026  •  MOVE DIFFERENT";position:absolute;bottom:36px;font-size:9px;letter-spacing:3px;color:#999}
+.section{padding:85px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}.section h2{font-size:clamp(32px,5vw,54px);letter-spacing:-2px;margin:10px 0 0}.view{font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid;padding-bottom:5px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product-art{height:330px;background:#e6e6e1;display:flex;align-items:center;justify-content:center;position:relative}.product-art.dark{background:#1b1b1b;color:#fff}.shirt{width:150px;height:175px;background:#111;clip-path:polygon(23% 0,38% 0,43% 8%,57% 8%,62% 0,77% 0,100% 20%,85% 39%,76% 31%,76% 100%,24% 100%,24% 31%,15% 39%,0 20%);position:relative}.shirt.white{background:#f9f9f7}.shirt:after{content:"EMS";position:absolute;top:55px;left:0;right:0;text-align:center;color:#eee;font-weight:900;font-size:20px}.shirt.white:after{color:#111}.product-info{display:flex;justify-content:space-between;gap:12px;padding:15px 0;font-size:13px}.product-info small{display:block;color:var(--muted);margin-top:5px}.price{font-weight:bold}
+.about{background:#e8e8e3;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{font-size:clamp(38px,5vw,64px);line-height:.95;letter-spacing:-3px;margin:14px 0}.about p{color:#555;line-height:1.8;font-size:14px;max-width:470px}.about-mark{background:#111;color:#fff;min-height:300px;display:flex;align-items:center;justify-content:center;font-size:clamp(80px,13vw,150px);font-weight:900;letter-spacing:-10px}
+footer{background:#111;color:#fff;padding:55px 7%;display:flex;justify-content:space-between;gap:30px;align-items:center}.footer-logo{font-size:32px;font-weight:900;letter-spacing:-2px}.footnote{font-size:11px;color:#aaa;line-height:1.7;text-align:right}
+@media(max-width:700px){header{padding:0 5%;height:68px}.nav{gap:12px;font-size:10px}.nav a:nth-child(2){display:none}.bag{padding:8px}.hero{grid-template-columns:1fr;padding:65px 7% 30px;min-height:auto}.hero-art{height:260px}.hero h1{letter-spacing:-4px}.section{padding:60px 6%}.products{grid-template-columns:1fr 1fr;gap:12px}.product-art{height:230px}.product-art:last-child{display:none}.about{grid-template-columns:1fr;gap:25px}.about-mark{min-height:220px}footer{flex-direction:column;align-items:flex-start}.footnote{text-align:left}}
+</style>
+</head>
+<body>
+<div class="announcement">EMS — NEW BRAND. NEW ENERGY.</div>
+<header>
+  <a class="logo" href="#">EMS<span>.</span></a>
+  <nav class="nav"><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a></nav>
+  <a class="bag" href="#shop">SHOP NOW ↗</a>
+</header>
+<main>
+<section class="hero">
+  <div><div class="kicker">The first collection · 2026</div><h1>MOVE<br>DIFFERENT.</h1><p>Everyday essentials with a streetwear edge. Built around clean design, confident details, and doing things your own way.</p><a class="cta" href="#shop">Explore the collection&nbsp; ↗</a></div>
+  <div class="hero-art"><div class="orb"></div></div>
+</section>
+<section class="section" id="shop">
+  <div class="section-head"><div><div class="eyebrow">EMS essentials</div><h2>Featured pieces</h2></div><span class="view">Collection 001</span></div>
+  <div class="products">
+    <article><div class="product-art"><div class="shirt"></div></div><div class="product-info"><div><strong>EMS Core Tee</strong><small>Black · Everyday fit</small></div><span class="price">$24.99</span></div></article>
+    <article><div class="product-art"><div class="shirt"></div></div><div class="product-info"><div><strong>EMS Essential Hoodie</strong><small>Black · Relaxed fit</small></div><span class="price">$34.99</span></div></article>
+  </div>
+  <p style="font-size:11px;color:#777;margin-top:20px">Preview prices and products — replace these with your actual items before publishing.</p>
+</section>
+<section class="section about" id="about">
+  <div><div class="eyebrow">More than a logo</div><h2>KEEP IT<br>ORIGINAL.</h2><p>EMS is about expressing your own style without overcomplicating it. Clean pieces, strong identity, and room to make it yours. This is just the beginning.</p></div>
+  <div class="about-mark">EMS.</div>
+</section>
+</main>
+<footer id="contact"><div><div class="footer-logo">EMS.</div><div style="font-size:10px;color:#aaa;letter-spacing:2px;margin-top:8px">MOVE DIFFERENT.</div></div><div class="footnote">QUESTIONS OR COLLABS?<br>YOUR-EMAIL@EXAMPLE.COM<br><br>© 2026 EMS. ALL RIGHTS RESERVED.</div></footer>
+</body>
+</html>
